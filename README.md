@@ -3,7 +3,7 @@
 <p align="center"><b>An AI research lab that finds the equations behind your data, and tells you when not to trust them.</b><br>
 <sub>Project: Lorenz. Python package and command line: <code>eqdisc</code>.</sub></p>
 
-<p align="center"><sub>Built at the <a href="https://iterate.inc/london-ai-science">AI x Science Hackathon</a> (Iterate, London, October 2026) by Sebastian Bruijns, Daniel Dehtyriov, Florian Ochs, Martin Szummer, Aditya Tandon and Mustafa Warsi, with Claude Code.</sub></p>
+<p align="center"><sub>Built at the <a href="https://iterate.inc/london-ai-science">AI x Science Hackathon</a> (Iterate, London, October 2026; track winner) by Sebastian Bruijns, Daniel Dehtyriov, Florian Ochs, Martin Szummer, Aditya Tandon and Mustafa Warsi, with Claude Code.</sub></p>
 
 ## In 30 seconds
 
