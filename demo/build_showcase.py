@@ -1,6 +1,6 @@
 """Collect the demo's artifacts into demo/showcase/ so the app reads nothing outside demo/ and renders instantly.
 
-    cd /Users/danield/eqdisc && PYTHONPATH=. python demo/build_showcase.py              # everything
+    PYTHONPATH=. python demo/build_showcase.py                                          # everything, from the repo root
     PYTHONPATH=. python demo/build_showcase.py gray_scott lageos                         # refresh some cases
 
 Cases (honest out-of-sample protocol, produced by eqdisc/oos.py):
@@ -24,9 +24,10 @@ REPO = DEMO.parent
 sys.path.insert(0, str(REPO))
 
 OUT = DEMO / "showcase"
-AR = Path("/Users/danield/iterate-hackathon/autoresearch")
 import os as _os
-LAGEOS_CSV = Path(_os.environ.get("EQDISC_LAGEOS_CSV", "/Users/danield/iterate-hackathon/orbit_discover/data/lageos1.csv"))
+# hackathon material outside this repo, assumed next to it unless set
+AR = Path(_os.environ.get("EQDISC_AUTORESEARCH_DIR", REPO.parent / "autoresearch"))
+LAGEOS_CSV = Path(_os.environ.get("EQDISC_LAGEOS_CSV", REPO.parent / "orbit_discover/data/lageos1.csv"))
 
 
 def _f32(a):
@@ -155,7 +156,7 @@ def build_lageos():
 
 
 # ----------------------------------------------------------------------------- A2. synthetic orbit, big Earth bulge
-ORBIT_CSV = Path(_os.environ.get("EQDISC_ORBIT_CSV", "/Users/danield/iterate-hackathon/orbit_discover/data/Challenge1.csv"))
+ORBIT_CSV = Path(_os.environ.get("EQDISC_ORBIT_CSV", REPO / "examples/data/Challenge1.csv"))
 
 
 def _orbit_elements(S):

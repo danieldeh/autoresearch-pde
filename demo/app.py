@@ -1,4 +1,4 @@
-"""eqdisc demo.   cd /Users/danield/eqdisc && PYTHONPATH=. streamlit run demo/app.py
+"""eqdisc demo.   From the repo root: PYTHONPATH=. streamlit run demo/app.py
 
 Three out-of-sample cases (one screen each) + a live "Run on your data" page. Reads only demo/showcase/ and
 demo/examples/ (build with demo/build_showcase.py). Rehearsal mode (EQDISC_DEMO_FAKE=1 or the sidebar toggle)
