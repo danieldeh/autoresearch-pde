@@ -3,6 +3,8 @@
 <p align="center"><b>An AI research lab that finds the equations behind your data, and tells you when not to trust them.</b><br>
 <sub>Project: Lorenz. Python package and command line: <code>eqdisc</code>.</sub></p>
 
+<p align="center"><sub>Built at the Iterate hackathon, October 2026, by Sebastian Bruijns, Daniel Dehtyriov, Florian Ochs, Martin Szummer, Aditya Tandon and Mustafa Warsi, with Claude Code.</sub></p>
+
 ## In 30 seconds
 
 - **You give it** measurements of something that changes: a satellite's positions, a chemical concentration on a grid, a chaotic field. Any of CSV, MAT, NPZ, HDF5 or JSON. No labels, no names, no hints.
